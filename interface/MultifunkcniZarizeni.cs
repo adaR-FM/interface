@@ -1,4 +1,4 @@
-namespace interface
+namespace Interface
 {
     public class MultifunkcniZarizeni : IPripojitelne, ITiskarna, ISkener
     {

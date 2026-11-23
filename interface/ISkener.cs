@@ -1,4 +1,4 @@
-namespace interface
+namespace Interface
 {
     public interface ISkener
     {

@@ -1,9 +1,7 @@
-namespace interface
+namespace Interface
 {
-    public interface IProgram
+    public interface ITiskarna
     {
         void Main(string[] args);
-    }
-}
     }
 }
