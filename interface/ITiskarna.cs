@@ -2,6 +2,8 @@ namespace Interface
 {
     public interface ITiskarna
     {
-        void Main(string[] args);
+        int PocetPapiru{get;}
+        bool BarevnyTisk{get; set;}
+        void Tiskni(string dokument);
     }
 }

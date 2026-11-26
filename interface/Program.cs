@@ -4,11 +4,11 @@
     {
         public static void Main(string[] args)
         {
-            Tiskarna EpsonTiskarna = new Tiskarna();
-            Skener EpsonSkener = new Skener();
-            MultifunkcniZarizeni EpsonMultifunkcniZarizeni = new MultifunkcniZarizeni();
+            //Tiskarna EpsonTiskarna = new Tiskarna();
+            //Skener EpsonSkener = new Skener();
+            MultifunkcniZarizeni EpsonMultifunkcniZarizeni = new MultifunkcniZarizeni("EPSON-LX-500-MULTI", "SN123456789", 100, true, 600, true);
 
-            EpsonTiskarna.Tiskni("vyplata.pdf");
+            //EpsonTiskarna.Tiskni("vyplata.pdf");
 
             Console.WriteLine(EpsonSkener.Skenuj());
 
@@ -22,6 +22,7 @@
 
             seznamTiskaren[0] = EpsonTiskarna;
             seznamTiskaren[1] = EpsonMultifunkcniZarizeni;
+
 
         }
 
